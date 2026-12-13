@@ -9,7 +9,7 @@ object Versions {
   val slick      = "3.6.1"
   val zioConfig  = "4.1.3"
   val zioLogging = "2.5.5"
-  val zio        = "2.1.27"
+  val zio        = "2.1.28"
   val zioPrelude = "1.0.0-RC49"
   val scala      = "3.9.0"
 }
