@@ -1,7 +1,7 @@
 object Versions {
   val config     = "1.4.10"
   val circe      = "1.15.0"
-  val h2         = "2.5.252"
+  val h2         = "2.6.260"
   val neo4j      = "6.5.0"
   val postgres   = "42.7.15"
   val scalatest  = "3.2.20"
